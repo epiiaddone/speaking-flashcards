@@ -73,13 +73,13 @@ export default function ReviewPage() {
           {/* Answer E->J */}
           {mode === 'ej' && showAnswer && (
             <div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['kanji']}
             </div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['hiragana']}
             </div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['romaji']}
             </div>
             </div>
@@ -88,13 +88,13 @@ export default function ReviewPage() {
           {/* Question J->E */}
           {mode === 'je' && (
                         <div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['kanji']}
             </div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['hiragana']}
             </div>
-            <div className="mt-2 rounded-lg bg-gray-50 p-2 text-center text-gray-700">
+            <div className="mt-2 text-lg rounded-lg bg-gray-50 p-2 text-center text-gray-700">
               {cards[currentIndex]['romaji']}
             </div>
             </div>
